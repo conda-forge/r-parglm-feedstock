@@ -3,7 +3,7 @@
 
 package:
   name: r-parglm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: db01224ce1a32389752ba6c22df494032d1cafeb4853dc7c051fd1f072db8c13
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
